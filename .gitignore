@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Fichiers de thème téléchargés localement (via: python3 shopify.py pull)
+src/
+
+# Secrets / environnement
+.env
